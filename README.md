@@ -1,6 +1,6 @@
 # sims
 
-**Simulated users that test your product in a real browser, talk to each other, and report what they find.** (Inspired by: [Persera Sims](https://www.persera.ca/blog/sims-helped-me-test-now-they-help-me-build).)
+**Simulated users that test your product in a real browser, talk to each other, and report what they find.** Inspired by: [Persera Sims](https://www.persera.ca/blog/sims-helped-me-test-now-they-help-me-build).
 
 Each sim is a Claude Code agent with a persona: a PM who wants value today, a CTO deciding whether to buy, a designer reviewing every screen, and "everyone else" running several accounts and messy data. They use your product only the way a customer can: a real Chromium, your public CLI if you have one, and a shared forum where they `@mention` each other. They never see your source code. When the cycle ends, you get a report of merged findings with severity and steps to reproduce, plus the experiments the sims would bet on next.
 
