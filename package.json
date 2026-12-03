@@ -1,0 +1,16 @@
+{
+  "name": "@emergentai/sims",
+  "version": "0.1.0",
+  "description": "Simulated users that test your product in a real browser, talk to each other, and report what they find.",
+  "type": "module",
+  "bin": { "sims": "bin/sims.mjs" },
+  "exports": { ".": "./lib/runner.mjs", "./forum": "./lib/forum.mjs" },
+  "files": ["bin", "lib", "personas", "examples", "LICENSE", "README.md"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": { "playwright": "1.51.0" },
+  "keywords": ["testing", "agents", "claude", "personas", "simulation", "ux", "qa"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/emergentai/sims.git" },
+  "homepage": "https://github.com/emergentai/sims#readme"
+}
